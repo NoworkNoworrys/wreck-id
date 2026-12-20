@@ -10,6 +10,16 @@
 - 3 date-stamped unnamed wrecks matched → Skeptic says unresolved (positions don't settle).
 - 60 date-less unnamed wrecks → candidate shortlists exist but all MEDIUM/LOW confidence.
 
+## Dashboard (20 Dec 2026)
+- Full register of all 147 added (was: only the 63 unnamed had a table).
+- Dossiers now render the UKHO `circumstan` text, which the page had been dropping.
+- 7 photographs on 6 records, from Commons/Wikipedia, licence and credit shown.
+- **Fixed: a `ReferenceError` in the map code had been aborting the whole script**,
+  so the map drew no markers and every section below it was empty. Verify with
+  `node tools/check-dashboard.js` after any page edit.
+- Source caveat: `circumstan` is truncated at 188 chars and `surveying_` at 192
+  by the EMODnet layer itself — confirmed against the live WFS.
+
 ## Next
 - Archive pipeline: Board of Trade reports, Lloyd's registers for exact positions.
 - Or dive verification (Rimfakse ~21 m, Poitiers ~22 m are the shallowest candidates).

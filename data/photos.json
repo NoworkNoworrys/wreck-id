@@ -1,0 +1,104 @@
+{
+  "_note": "Photographs matched to charted wreck records by UKHO wreck_id. Every entry was checked against the vessel's loss date or an explicit identifier in the source description before being accepted; name-only matches were rejected (searching Commons for 'Green Ranger' returns Power Rangers cosplay, 'Goliath' returns an 1898 battleship). match=confirmed means the source ties the image to this vessel; match=class means it shows another vessel of the same class and is NOT this wreck.",
+  "_sources_tried": "en.wikipedia.org search + pageimages for all 84 named wrecks; commons.wikimedia.org File-namespace search for all 84; 61 targeted article-title lookups; Commons searches for north-Cornwall wreck-site photography.",
+  "by_wreck_id": {
+    "17867": [
+      {
+        "file": "photos/hmcs-regina-k234.jpg",
+        "alt": "Black and white photograph of the corvette HMCS Regina under way",
+        "caption": "HMCS Regina (K234), photographed in 1942 or 1943. The chart record says she was torpedoed by German submarine U 667 while escorting convoy EBC.66.",
+        "credit": "Canadian Navy Heritage / National Defence (negative CT-252)",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:HMCS_Regina_K234_CT-252.jpg",
+        "match": "confirmed",
+        "why": "Source description names the pennant number K234 explicitly."
+      }
+    ],
+    "57962": [
+      {
+        "file": "photos/hmhs-rewa.jpg",
+        "alt": "Black and white photograph of the steamship Rewa",
+        "caption": "The Rewa, built 1906 by W. Denny & Bros of Dumbarton. Taken before 1914 — she is not yet carrying hospital-ship markings.",
+        "credit": "Pat Gariepy, via naval-history.net",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:WW1_HSRewa_built_1906_sunk_1918.JPG",
+        "match": "confirmed",
+        "why": "Source file records the vessel as built 1906 and sunk 1918, matching this record's build history and loss date."
+      }
+    ],
+    "17843": [
+      {
+        "file": "photos/rewa-sinking.jpg",
+        "alt": "Illustration of the hospital ship Rewa sinking at night",
+        "caption": "The sinking of the hospital ship Rewa, drawn shortly after she was torpedoed on 4 January 1918. This record and wreck 57962 carry the same build history and the same loss date 1.6 km apart — two charted positions for one ship.",
+        "credit": "Frédéric de Haenen — Wellcome Collection (L0006208)",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_sinking_of_the_British_Hospital_Ship_%22Rewa%22._Wellcome_L0006208.jpg",
+        "match": "confirmed",
+        "why": "Source names the vessel and dates the event to January 1918, matching this record's loss date."
+      }
+    ],
+    "17950": [
+      {
+        "file": "photos/maria-asumpta-brig.jpg",
+        "alt": "Colour photograph of the brig Maria Asumpta under sail",
+        "caption": "The brig Maria Asumpta on the Medway in June 1991, four years before she was lost. Built in Badalona in 1858, she was the oldest active wooden sailing ship in the world.",
+        "credit": "Murgatroyd49",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maria_Asumpta_brig.jpg",
+        "match": "confirmed",
+        "why": "Named vessel, photographed 1991, consistent with this record's 1858 build and 1995 loss."
+      },
+      {
+        "file": "photos/maria-asumpta-rumps-point.png",
+        "alt": "Photograph of the cliffs and rocks at Rumps Point, north Cornwall",
+        "caption": "Rumps Point, where she struck. The chart gives the loss as 31 May 1995; the photographer's record and most published accounts give 30 May — a one-day disagreement worth knowing about.",
+        "credit": "Josep Estruch Traité",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rumps_Point,_naufragi_del_Maria_Asumpta_1995_05_30.png",
+        "match": "confirmed",
+        "why": "Source describes this exact location as the wreck site of the brig Maria Asumpta."
+      }
+    ],
+    "17860": [
+      {
+        "file": "photos/rfa-green-ranger.jpg",
+        "alt": "Black and white photograph of the naval tanker RFA Green Ranger under way",
+        "caption": "RFA Green Ranger under way. The chart record has her under tow by the tug Caswell, Devonport for Cardiff, when the tow parted in a force 8 from the north-north-east and she went beam-on onto the rocks at Longpeak. Hartland lifeboat took off all seven aboard.",
+        "credit": "Royal Navy official photographer — Imperial War Museum (FL 13587)",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Rfa_Green_Ranger_FL13587.jpg",
+        "match": "confirmed",
+        "why": "Source names the vessel; she was the only RFA Green Ranger, lost 1962."
+      }
+    ],
+    "17841": [
+      {
+        "file": "photos/lci-l-class.jpg",
+        "alt": "Black and white photograph of a US Navy landing craft infantry being loaded",
+        "caption": "USS LCI(L)-196 off Sicily, July 1943 — another craft of the same class, not this one. No photograph of LCI(L)99 herself was found. The chart record says only that she was sunk in convoy by torpedoes during Operation Neptune.",
+        "credit": "Official U.S. Navy photograph (NH 97260)",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Landing_Craft_Infantry-LCI(L)196.jpg",
+        "match": "class",
+        "why": "Shows the vessel class only. Included to illustrate the type; it is not this wreck."
+      }
+    ]
+  },
+  "rejected": [
+    {"wreck": "TENERIFFA (POSSIBLY)", "file": "File:Het stoomkoopvaardijschip Teneriffa", "reason": "Antwerp museum photograph of a steamer named Teneriffa, but nothing ties it to the vessel lost 26/02/1940, and the chart identification is itself only 'POSSIBLY'. A second Commons photo is dated 1955 and so is a different ship of the same name."},
+    {"wreck": "GOLIATH", "file": "HMS Goliath (1898)", "reason": "Wrong vessel — an 1898 battleship, not a 50-ton trawler lost in 1969."},
+    {"wreck": "JOHN TAYLOR", "file": "John Taylor Wood", "reason": "Wrong entity — a person."},
+    {"wreck": "BRABANT", "file": "Le Morne Brabant", "reason": "Wrong entity — a mountain in Mauritius."},
+    {"wreck": "FLORA", "file": "Celebrity Flora", "reason": "Wrong vessel — a modern cruise ship."},
+    {"wreck": "ANGELE (POSSIBLY)", "file": "Angele Aline", "reason": "Wrong entity."},
+    {"wreck": "UB 65", "file": "—", "reason": "No photograph on Commons. The Wikipedia article carries no image."},
+    {"wreck": "EZRA WESTON", "file": "Ezra Weston.jpg", "reason": "Wrong entity — a portrait of Ezra Weston II, a Massachusetts shipbuilder who died in 1842."}
+  ],
+  "nearby_not_in_this_dataset": [
+    {"vessel": "Bencoolen", "note": "Wrecked at Bude 1862; engravings of the salvage on Commons. Not one of the 147 charted records."},
+    {"vessel": "Llandaff", "note": "Cardiff collier wrecked at Bude 2 October 1899; photograph on Commons (CC0, Rijksmuseum). Not one of the 147."},
+    {"vessel": "Woodbridge", "note": "Wrecked at Northcott Mouth near Bude; postcard on Commons. Not one of the 147."},
+    {"vessel": "unidentified", "note": "'Shipwreck remains at Menachurch Point' (Geograph, CC BY-SA 2.0) — intertidal remains north of Bude, not matched to any charted record here."}
+  ]
+}

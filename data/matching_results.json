@@ -1,0 +1,2425 @@
+[
+ {
+  "wreck_idx": 0,
+  "lat": 50.8468,
+  "lon": -4.7302,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 13.06,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 21.65,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 21.65,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 1,
+  "lat": 50.5157,
+  "lon": -5.0345,
+  "cat": "Dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Aleppo Merchant",
+    "year": "1658",
+    "dist_km": 1.72,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Hemsley 1",
+    "year": "1969",
+    "dist_km": 1.72,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Petrel of Leith",
+    "year": "1886",
+    "dist_km": 1.72,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "John Taylor",
+    "year": "1854",
+    "dist_km": 2.1,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Carl",
+    "year": "1917",
+    "dist_km": 2.55,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Le Sillon",
+    "year": "2014",
+    "dist_km": 3.48,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 2,
+  "lat": 50.9763,
+  "lon": -4.7167,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 7.29,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 24.65,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 24.65,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 3,
+  "lat": 50.7212,
+  "lon": -4.7695,
+  "cat": "Dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Flora",
+    "year": "1918",
+    "dist_km": 3.08,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 25.69,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 25.69,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 4,
+  "lat": 50.8608,
+  "lon": -4.6768,
+  "cat": "Dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Acacia",
+    "year": "1916",
+    "dist_km": 4.01,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 9.93,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 25.16,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 25.16,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 5,
+  "lat": 50.6096,
+  "lon": -4.9982,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-55",
+    "year": "1918",
+    "dist_km": 2.57,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Runswick",
+    "year": "1918",
+    "dist_km": 2.88,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Le Sillon",
+    "year": "2014",
+    "dist_km": 7.4,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Magda",
+    "year": "1915",
+    "dist_km": 7.4,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 8.28,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 17.34,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 6,
+  "lat": 50.7428,
+  "lon": -4.885,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 10.74,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 18.56,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 18.56,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 7,
+  "lat": 50.6443,
+  "lon": -4.9057,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 9.9,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Magda",
+    "year": "1915",
+    "dist_km": 14.11,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 16.08,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 8,
+  "lat": 50.7415,
+  "lon": -5.0531,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 2.83,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 6.91,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 15.54,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 15.54,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 9,
+  "lat": 50.6897,
+  "lon": -5.0277,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 1.11,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "high"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 8.26,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 21.24,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 21.24,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 10,
+  "lat": 50.6756,
+  "lon": -4.8587,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Milly",
+    "year": "1918",
+    "dist_km": 3.76,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 15.77,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 25.92,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 25.92,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 11,
+  "lat": 50.8643,
+  "lon": -4.8594,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 12.38,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 12.38,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 16.58,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 12,
+  "lat": 50.9846,
+  "lon": -4.7476,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 9.62,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 23.16,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 23.16,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 13,
+  "lat": 50.9426,
+  "lon": -4.8647,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 13.72,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 13.72,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 14,
+  "lat": 50.998,
+  "lon": -4.9693,
+  "cat": "Non-dangerous wreck",
+  "sunk": "19980503",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 13.81,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 13.81,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 15,
+  "lat": 50.9945,
+  "lon": -4.8858,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 16.36,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 16.36,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 16,
+  "lat": 51.0079,
+  "lon": -4.5934,
+  "cat": "Dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Shad Thames",
+    "year": "1918",
+    "dist_km": 4.44,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Dalegarth Force",
+    "year": "1918",
+    "dist_km": 4.44,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Gregynog",
+    "year": "1918",
+    "dist_km": 4.44,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Rimfakse",
+    "year": "1918",
+    "dist_km": 4.44,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 7.44,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 17,
+  "lat": 50.8245,
+  "lon": -4.947,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 8.74,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 8.74,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 9.1,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 18,
+  "lat": 50.7482,
+  "lon": -4.9461,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 6.42,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 9.75,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 15.97,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 15.97,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 19,
+  "lat": 50.7005,
+  "lon": -5.0511,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 2.53,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 7.15,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 20.07,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 20.07,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 20,
+  "lat": 50.8172,
+  "lon": -4.9627,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 7.76,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 8.65,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 8.65,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 21,
+  "lat": 50.721,
+  "lon": -5.0077,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 4.87,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 5.12,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 17.86,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 17.86,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 22,
+  "lat": 50.7255,
+  "lon": -4.9511,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 7.23,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 7.69,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 18.21,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 18.21,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 23,
+  "lat": 50.7392,
+  "lon": -4.8098,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 16.01,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 22.27,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 22.27,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 24,
+  "lat": 50.7505,
+  "lon": -4.75,
+  "cat": "Dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 24.65,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 24.65,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 25,
+  "lat": 50.7139,
+  "lon": -4.9477,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 7.12,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 8.23,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 19.52,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 19.52,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 26,
+  "lat": 50.8705,
+  "lon": -5.0411,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 1.24,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "high"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 1.24,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "high"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 11.87,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 27,
+  "lat": 50.8305,
+  "lon": -5.0077,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 5.88,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 5.88,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 7.63,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 28,
+  "lat": 50.9365,
+  "lon": -4.7717,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 10.25,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 19.41,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 19.41,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 29,
+  "lat": 50.724,
+  "lon": -4.9424,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 7.82,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 8.06,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 18.57,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 18.57,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 30,
+  "lat": 50.7489,
+  "lon": -4.9288,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 7.58,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 10.61,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 16.41,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 16.41,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 31,
+  "lat": 50.7422,
+  "lon": -4.8911,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 10.34,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 18.38,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 18.38,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 32,
+  "lat": 50.8872,
+  "lon": -4.795,
+  "cat": "Dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 13.44,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 16.78,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 16.78,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 33,
+  "lat": 50.7541,
+  "lon": -5.0235,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 1.31,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "high"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 8.22,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 14.09,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 14.09,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 34,
+  "lat": 50.9761,
+  "lon": -4.8298,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 14.71,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 17.82,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 17.82,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 35,
+  "lat": 50.8515,
+  "lon": -4.6257,
+  "cat": "Dangerous wreck",
+  "sunk": "19180502",
+  "candidates": [
+   {
+    "name": "Acacia",
+    "year": "1916",
+    "dist_km": 1.71,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Caledonia",
+    "year": "1843",
+    "dist_km": 4.78,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Primrose",
+    "year": "1852",
+    "dist_km": 4.78,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Polbrae",
+    "year": "1918",
+    "dist_km": 4.78,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "James Dunn",
+    "year": "1865",
+    "dist_km": 4.78,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Mary E Campbell",
+    "year": "1867",
+    "dist_km": 4.78,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 36,
+  "lat": 50.8015,
+  "lon": -4.8287,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 15.03,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 16.89,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 16.89,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 37,
+  "lat": 50.5358,
+  "lon": -4.8902,
+  "cat": "Wreck showing any portion of hull or superstructure",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Letitia",
+    "year": "1843",
+    "dist_km": 2.63,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Marco Primogenito",
+    "year": "1878",
+    "dist_km": 2.63,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Camel",
+    "year": "1891",
+    "dist_km": 2.63,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Janie Vivian",
+    "year": "1901",
+    "dist_km": 2.63,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Britannia",
+    "year": "1801",
+    "dist_km": 3.55,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Cornish Oak",
+    "year": "1801",
+    "dist_km": 3.55,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 38,
+  "lat": 50.6655,
+  "lon": -5.0511,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 2.05,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 11.0,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Magda",
+    "year": "1915",
+    "dist_km": 13.24,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 23.95,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 23.95,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 39,
+  "lat": 50.5356,
+  "lon": -4.8894,
+  "cat": "Wreck showing any portion of hull or superstructure",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Letitia",
+    "year": "1843",
+    "dist_km": 2.69,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Marco Primogenito",
+    "year": "1878",
+    "dist_km": 2.69,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Camel",
+    "year": "1891",
+    "dist_km": 2.69,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Janie Vivian",
+    "year": "1901",
+    "dist_km": 2.69,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Britannia",
+    "year": "1801",
+    "dist_km": 3.61,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Cornish Oak",
+    "year": "1801",
+    "dist_km": 3.61,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 40,
+  "lat": 50.7102,
+  "lon": -4.8527,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 14.08,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 22.84,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 22.84,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 41,
+  "lat": 50.5358,
+  "lon": -4.8894,
+  "cat": "Wreck showing any portion of hull or superstructure",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Letitia",
+    "year": "1843",
+    "dist_km": 2.68,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Marco Primogenito",
+    "year": "1878",
+    "dist_km": 2.68,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Camel",
+    "year": "1891",
+    "dist_km": 2.68,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Janie Vivian",
+    "year": "1901",
+    "dist_km": 2.68,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Britannia",
+    "year": "1801",
+    "dist_km": 3.61,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Cornish Oak",
+    "year": "1801",
+    "dist_km": 3.61,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 42,
+  "lat": 50.6244,
+  "lon": -5.0111,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-55",
+    "year": "1918",
+    "dist_km": 2.66,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Runswick",
+    "year": "1918",
+    "dist_km": 3.45,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 6.44,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Le Sillon",
+    "year": "2014",
+    "dist_km": 8.76,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Magda",
+    "year": "1915",
+    "dist_km": 8.76,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 15.59,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 43,
+  "lat": 50.6797,
+  "lon": -4.9027,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 9.25,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 13.15,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 24.18,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 24.18,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 44,
+  "lat": 50.5978,
+  "lon": -4.9761,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Runswick",
+    "year": "1918",
+    "dist_km": 4.09,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-55",
+    "year": "1918",
+    "dist_km": 4.18,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Hope",
+    "year": "1843",
+    "dist_km": 4.19,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Harriet",
+    "year": "1880",
+    "dist_km": 4.19,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Mary Ann",
+    "year": "1917",
+    "dist_km": 4.19,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Germaine",
+    "year": "1918",
+    "dist_km": 4.19,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 45,
+  "lat": 50.9019,
+  "lon": -4.6744,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 5.8,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 25.33,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 25.33,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 46,
+  "lat": 50.8339,
+  "lon": -4.9761,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 6.61,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 6.61,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 8.78,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 47,
+  "lat": 50.8125,
+  "lon": -4.9105,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 10.22,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 11.52,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 11.52,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 48,
+  "lat": 50.9922,
+  "lon": -4.6244,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 5.33,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 49,
+  "lat": 50.5922,
+  "lon": -4.9969,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Runswick",
+    "year": "1918",
+    "dist_km": 2.67,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Saint Georges",
+    "year": "1918",
+    "dist_km": 2.93,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-55",
+    "year": "1918",
+    "dist_km": 3.0,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Le Sillon",
+    "year": "2014",
+    "dist_km": 5.67,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Magda",
+    "year": "1915",
+    "dist_km": 5.67,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 10.16,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 50,
+  "lat": 50.5903,
+  "lon": -4.9794,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Runswick",
+    "year": "1918",
+    "dist_km": 3.93,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-55",
+    "year": "1918",
+    "dist_km": 4.21,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Hope",
+    "year": "1843",
+    "dist_km": 4.33,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Harriet",
+    "year": "1880",
+    "dist_km": 4.33,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Mary Ann",
+    "year": "1917",
+    "dist_km": 4.33,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Germaine",
+    "year": "1918",
+    "dist_km": 4.33,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 51,
+  "lat": 50.8772,
+  "lon": -5.0577,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 1.71,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 1.71,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 12.71,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 52,
+  "lat": 50.7677,
+  "lon": -4.9044,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 9.12,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 15.51,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 15.51,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 53,
+  "lat": 50.997,
+  "lon": -4.9727,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 13.62,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 13.62,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 54,
+  "lat": 50.9963,
+  "lon": -4.9712,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 13.58,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 13.58,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 55,
+  "lat": 50.9755,
+  "lon": -4.5622,
+  "cat": "Dangerous wreck",
+  "sunk": "19180428",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 5.66,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 56,
+  "lat": 50.6339,
+  "lon": -5.0177,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "U-55",
+    "year": "1918",
+    "dist_km": 3.37,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Runswick",
+    "year": "1918",
+    "dist_km": 4.25,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 5.31,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Magda",
+    "year": "1915",
+    "dist_km": 9.73,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Dumfries",
+    "year": "1915",
+    "dist_km": 14.5,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 57,
+  "lat": 50.6178,
+  "lon": -4.8544,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Anna Maria",
+    "year": "1828",
+    "dist_km": 3.1,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "SS Lynx",
+    "year": "1899",
+    "dist_km": 3.18,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Castor 1",
+    "year": "1980",
+    "dist_km": 3.18,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Thornton",
+    "year": "1700",
+    "dist_km": 3.36,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 58,
+  "lat": 50.5989,
+  "lon": -4.9977,
+  "cat": "Dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Runswick",
+    "year": "1918",
+    "dist_km": 2.57,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "U-55",
+    "year": "1918",
+    "dist_km": 2.66,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Saint Georges",
+    "year": "1918",
+    "dist_km": 3.29,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Le Sillon",
+    "year": "2014",
+    "dist_km": 6.31,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Magda",
+    "year": "1915",
+    "dist_km": 6.31,
+    "kind": "off",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "U-53",
+    "year": "1918",
+    "dist_km": 9.43,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 59,
+  "lat": 50.6372,
+  "lon": -4.8289,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Milly",
+    "year": "1918",
+    "dist_km": 3.18,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "SS Lynx",
+    "year": "1899",
+    "dist_km": 4.92,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   },
+   {
+    "name": "Castor 1",
+    "year": "1980",
+    "dist_km": 4.92,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 60,
+  "lat": 50.997,
+  "lon": -4.8658,
+  "cat": "Non-dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Tilly",
+    "year": "1906",
+    "dist_km": 17.5,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Maria Jose",
+    "year": "1918",
+    "dist_km": 17.5,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 61,
+  "lat": 50.9512,
+  "lon": -4.6193,
+  "cat": "Dangerous wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Elna E",
+    "year": "1941",
+    "dist_km": 0.91,
+    "kind": "bearing",
+    "tonnage": null,
+    "confidence": "high"
+   }
+  ]
+ },
+ {
+  "wreck_idx": 62,
+  "lat": 50.8359,
+  "lon": -4.5612,
+  "cat": "Distributed remains of wreck",
+  "sunk": "n/a",
+  "candidates": [
+   {
+    "name": "Caledonia",
+    "year": "1843",
+    "dist_km": 0.47,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Primrose",
+    "year": "1852",
+    "dist_km": 0.47,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Polbrae",
+    "year": "1918",
+    "dist_km": 0.47,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "James Dunn",
+    "year": "1865",
+    "dist_km": 0.47,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Mary E Campbell",
+    "year": "1867",
+    "dist_km": 0.47,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   },
+   {
+    "name": "Fanny",
+    "year": "1772",
+    "dist_km": 1.35,
+    "kind": "place",
+    "tonnage": null,
+    "confidence": "medium"
+   }
+  ]
+ }
+]

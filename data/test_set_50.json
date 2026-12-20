@@ -1,0 +1,702 @@
+[
+ {
+  "id": "R001",
+  "year": "1790",
+  "source_text": "Year 1790. * 177-ton brig and slave ship, the Alert wrecked at Bude while bound from Bristol to Africa with a cargo of iron. Five of the crew are in the Parish of Stratton burials register.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Alert",
+   "date": "1790",
+   "tonnage": 177,
+   "cargo": "iron",
+   "type": "brig and slave ship",
+   "location": "Bude"
+  }
+ },
+ {
+  "id": "R002",
+  "year": "1874",
+  "source_text": "Year 1874. * 28 August \u2013 smack Josephine () sank during a gale 1.5 miles off Trevose Head. The Board of Trade considered her to be overloaded with 86 tons of coal from Cardiff. All four crew lost their lives.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Josephine",
+   "date": "1874",
+   "tonnage": 86,
+   "cargo": "coal",
+   "type": "smack",
+   "location": "1.5 miles off Trevose Head"
+  }
+ },
+ {
+  "id": "R003",
+  "year": "1916",
+  "source_text": "Year 1916. * 1 December \u2013 schooner Saint Joseph () sunk 15 miles NW of Trevose Head by UB-18 () while en route from Cardiff to Bordeaux with 245 tons of coal.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Saint Joseph",
+   "date": "1916",
+   "tonnage": 245,
+   "cargo": "coal",
+   "type": "schooner",
+   "location": "15 miles NW of Trevose Head"
+  }
+ },
+ {
+  "id": "R004",
+  "year": "1942",
+  "source_text": "Year 1942. * 20 March \u2013 steamer Risoy () carrying 450 ton of scrap iron from Southampton to Swansea sunk in an air raid off Trevose Head with the loss of one crew.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Risoy",
+   "date": "1942",
+   "tonnage": 450,
+   "cargo": "scrap iron",
+   "type": "steamer",
+   "location": "off Trevose Head"
+  }
+ },
+ {
+  "id": "R005",
+  "year": "1869",
+  "source_text": "Year 1869. * brigantine Cornelia Maria () carrying 217 tons of china clay from Par and sprang a leak on the 13th. By the 16th there was six feet of water in her hold and her crew abandoned ship seven miles NW of Widemouth Bay. (Actual month not mentioned in source.) Scheduled Ancient Monument no. 1105579.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Cornelia Maria",
+   "date": "1869",
+   "tonnage": 217,
+   "cargo": "china clay",
+   "type": "brigantine",
+   "location": "seven miles NW of Widemouth Bay"
+  }
+ },
+ {
+  "id": "R006",
+  "year": "1881",
+  "source_text": "Year 1881. * 17 April \u2013 the 99-ton Padstow schooner Katie (), carrying starch from Norwich to Dublin, struck the Runnelstone and sank with no loss of life.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Katie",
+   "date": "1881",
+   "tonnage": 99,
+   "cargo": "starch",
+   "type": "schooner",
+   "location": "Runnelstone"
+  }
+ },
+ {
+  "id": "R007",
+  "year": "1828",
+  "source_text": "Year 1828. * 29 October \u2013 sloop Anna Maria () of Padstow sank near Porthleven when her tow rope to the brig Oakwell broke. She was carrying roofing slates from Port Gaverne to Truro.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Anna Maria",
+   "date": "1828",
+   "tonnage": null,
+   "cargo": "roofing slates",
+   "type": "sloop",
+   "location": "near Porthleven"
+  }
+ },
+ {
+  "id": "R008",
+  "year": "1855",
+  "source_text": "Year 1855. * 26 February \u2013 brig Marian () was found on the shore five miles north of Bude. Also known as Marina, Maria and Marina, she was carrying alabaster. Scheduled Ancient Monument no. 905581.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Marian",
+   "date": "1855",
+   "tonnage": null,
+   "cargo": "alabaster",
+   "type": "brig",
+   "location": "on the shore five miles north of Bude"
+  }
+ },
+ {
+  "id": "R009",
+  "year": "1877",
+  "source_text": "Year 1877. * 3 March \u2013 sailing barge Elizabeth Scown () with a cargo of granite hit the reef near the Bude breakwater. The Bude Lifeboat (25px Royal National Lifeboat Institution) was struck by a large wave breaking her rudder and several oars, and capsized when hit by a second wave. The coxswain James Maynard was the only crew member not to wear a regulation cork lifejacket and the only casualty.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Elizabeth Scown",
+   "date": "1877",
+   "tonnage": null,
+   "cargo": "granite",
+   "type": "sailing barge",
+   "location": "reef near the Bude breakwater"
+  }
+ },
+ {
+  "id": "R010",
+  "year": "1878",
+  "source_text": "Year 1878. * 25 January (first report) \u2013 Pioneer (): Wreckage of the steamship was found off Padstow. She was carrying coal and unspecified cargo from Briton Ferry to Hayle.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Pioneer",
+   "date": "1878",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "steamship",
+   "location": "off Padstow"
+  }
+ },
+ {
+  "id": "R011",
+  "year": "1878",
+  "source_text": "Year 1878. * 24 March \u2013 the barque Marco Primogenito () carrying coal and unspecified cargo from Greenock to Alexandria went ashore in Hell Bay, on the Camel estuary. The Stepper Point signal station was inoperative due to the bad weather and, without instructions the barque was on the wrong, St Minver, side of the estuary. The hull went to matchwood within twenty minutes and an inspection of the hull found it was poorly constructed and held together with only spike nails.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Marco Primogenito",
+   "date": "1878",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "barque",
+   "location": "Hell Bay, on the Camel estuary"
+  }
+ },
+ {
+  "id": "R012",
+  "year": "1880",
+  "source_text": "Year 1880. * 7 August \u2013 the smack Harriet of Bideford was wrecked on Pentire Point East, Newquay while carrying coal from Swansea to Hayle. There was controversy over the launching of the lifeboat and the crew were eventually saved by the Newquay lifeboat.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Harriet",
+   "date": "1880",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "smack",
+   "location": "Pentire Point East, Newquay"
+  }
+ },
+ {
+  "id": "R013",
+  "year": "1891",
+  "source_text": "Year 1891. * 29 January \u2013 brigatine Josephet Marie () collided with the Barry streamer Blairmount () in fog off Trevose Head while carrying pitchwood from Hennebont, France to Newport, Wales.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Josephet Marie",
+   "date": "1891",
+   "tonnage": null,
+   "cargo": "pitchwood",
+   "type": "brigatine",
+   "location": "off Trevose Head"
+  }
+ },
+ {
+  "id": "R014",
+  "year": "1894",
+  "source_text": "Year 1894. * 29 January \u2013 brigantine Welm (), (English: William) carrying coal from Swansea wrecked on the Black Rock just to the north of Crackington Haven. Only one of the eight crew survived.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Welm",
+   "date": "1894",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "brigantine",
+   "location": "Black Rock, just north of Crackington Haven"
+  }
+ },
+ {
+  "id": "R015",
+  "year": "1915",
+  "source_text": "Year 1915. * 18 August \u2013 steamer Magda () carrying coal from Port Talbot to Nantes torpedoed by U-27 (), 8 miles off Trevose Head.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Magda",
+   "date": "1915",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "steamer",
+   "location": "8 miles off Trevose Head"
+  }
+ },
+ {
+  "id": "R016",
+  "year": "1917",
+  "source_text": "Year 1917. * 11 September \u2013 Dublin schooner William () on voyage from Cardiff to St Brieuc with a cargo of coal was sunk by the submarine UC-51 () 4 miles NW by N of Crackington Haven. The crew were fired on but only there was only one casualty from shrapnel.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "William",
+   "date": "1917",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "schooner",
+   "location": "4 miles NW by N of Crackington Haven"
+  }
+ },
+ {
+  "id": "R017",
+  "year": "1862",
+  "source_text": "Year 1862. * overturned brig Frieza () drifted ashore under Efford Cliff at Bude; initially there was no indication of her nationality or name. She carried a cargo of petrol and a dark purple paste which may have been a dye.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Frieza",
+   "date": "1862",
+   "tonnage": null,
+   "cargo": "petrol and a dark purple paste",
+   "type": "brig",
+   "location": "under Efford Cliff at Bude"
+  }
+ },
+ {
+  "id": "R018",
+  "year": "1865",
+  "source_text": "Year 1865. * 14 January \u2013 brigantine Ceres () carrying roof slate from Padstow to Hayle broke her moorings while in Boscastle harbour and ran up the beach during hurricane-force winds. She was badly damaged on the next tide and became a wreck.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Ceres",
+   "date": "1865",
+   "tonnage": null,
+   "cargo": "roof slate",
+   "type": "brigantine",
+   "location": "Boscastle harbour"
+  }
+ },
+ {
+  "id": "R019",
+  "year": "1865",
+  "source_text": "Year 1865. * 15 January \u2013 brig Juanito () lost her way while carrying sugar and molasses from Cardenas to Greenock and struck the rocks at Duckpool, north of Bude Haven with the loss on one crew.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Juanito",
+   "date": "1865",
+   "tonnage": null,
+   "cargo": "sugar and molasses",
+   "type": "brig",
+   "location": "Duckpool, north of Bude Haven"
+  }
+ },
+ {
+  "id": "R020",
+  "year": "1865",
+  "source_text": "Year 1865. * 25 October \u2013 barque Georgina () went ashore in NW force 10 winds at Stanbury Mouth, Bude Haven with three dead. She was bound for Cardiff from Archangel with a cargo of \u2033deals\u2033 (timber) which was sold on the beach.",
+  "for_leif_check": true,
+  "gold": {
+   "ship_name": "Georgina",
+   "date": "1865",
+   "tonnage": null,
+   "cargo": "deals (timber)",
+   "type": "barque",
+   "location": "Stanbury Mouth, Bude Haven"
+  }
+ },
+ {
+  "id": "R021",
+  "year": "1865",
+  "source_text": "Year 1865. * 11 December \u2013 the schooner Volunteer () of Plymouth was struck and sunk off Trevose Head by the SS Minerva with the loss of five crew. She was carrying coal from Swansea to Plymouth.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Volunteer",
+   "date": "1865",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "schooner",
+   "location": "off Trevose Head"
+  }
+ },
+ {
+  "id": "R022",
+  "year": "1865",
+  "source_text": "Year 1865. * 29 December \u2013 barque Juliet () carrying sugar and 400 casks of rum from Demerara to London was making for Padstow Harbour and drifted ashore. The crew was saved by the Padstow lifeboat and 280 casks of rum were salvaged later.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Juliet",
+   "date": "1865",
+   "tonnage": null,
+   "cargo": "sugar and 400 casks of rum",
+   "type": "barque",
+   "location": null
+  }
+ },
+ {
+  "id": "R023",
+  "year": "1867",
+  "source_text": "Year 1867. * 7 October \u2013 the schooner Active () carrying culm foundered twelve miles off Trevose Head in a WNW force 8 gale. One of her four crew died.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Active",
+   "date": "1867",
+   "tonnage": null,
+   "cargo": "culm",
+   "type": "schooner",
+   "location": "twelve miles off Trevose Head"
+  }
+ },
+ {
+  "id": "R024",
+  "year": "1884",
+  "source_text": "Year 1884. * 15 May \u2013 the 513-ton vessel Athanasios Vagliamos () sprang a leak west of the Isles of Scilly while carrying coal from Swansea for Italy. While heading for land the vessel was driven ashore on rocks just above Port Gaverne. The three crew took to the boat and landed safely ashore.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Athanasios Vagliamos",
+   "date": "1884",
+   "tonnage": 513,
+   "cargo": "coal",
+   "type": null,
+   "location": "on rocks just above Port Gaverne"
+  }
+ },
+ {
+  "id": "R025",
+  "year": "1884",
+  "source_text": "Year 1884. * 10 October \u2013 the Penzance schooner Eliza () grounded on the Dunbar at the entrance to Padstow harbour while carrying coal from Porthcawl to Penzance. The crew were taken off by the lifeboat Arab.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Eliza",
+   "date": "1884",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "schooner",
+   "location": "the Dunbar at the entrance to Padstow harbour"
+  }
+ },
+ {
+  "id": "R026",
+  "year": "1884",
+  "source_text": "Year 1884. * 5 December \u2013 steamer Alliance () disappeared while en route from Cardiff to St Nazaire with a cargo of coal. Wreckage was found off Boscastle.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Alliance",
+   "date": "1884",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "steamer",
+   "location": "off Boscastle"
+  }
+ },
+ {
+  "id": "R027",
+  "year": "1886",
+  "source_text": "Year 1886. * 9 December \u2013 the Petrel of Leith a schooner was wrecked at Wine Cove near Treyarnon bay. Two were lost out of a crew of seven. The cargo of marble was salvaged.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Petrel",
+   "date": "1886",
+   "tonnage": null,
+   "cargo": "marble",
+   "type": "schooner",
+   "location": "Wine Cove near Treyarnon bay"
+  }
+ },
+ {
+  "id": "R028",
+  "year": "1887",
+  "source_text": "Year 1887. * 13 March \u2013 Schooner Gypsy Queen () of Padstow carrying cement wrecked on Maenheere Rock, The Lizard.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Gypsy Queen",
+   "date": "1887",
+   "tonnage": null,
+   "cargo": "cement",
+   "type": "schooner",
+   "location": "Maenheere Rock, The Lizard"
+  }
+ },
+ {
+  "id": "R029",
+  "year": "1888",
+  "source_text": "Year 1888. * 29 March \u2013 the three-mast vessel William Tapscott, bound for Cardiff from Rio de Janeiro with 600 tons of granite, ran aground at Bude. The crew reached the shore and the vessel is a total wreck.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "William Tapscott",
+   "date": "1888",
+   "tonnage": null,
+   "cargo": "granite",
+   "type": "three-mast vessel",
+   "location": "Bude"
+  }
+ },
+ {
+  "id": "R030",
+  "year": "1890",
+  "source_text": "Year 1890. * 14 November \u2013 The Devoran schooner Marianne () foundered while carrying coal from Penarth to Devoran. The vessel was found bottom up, from Boscastle. Four of the five crew perished.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Marianne",
+   "date": "1890",
+   "tonnage": null,
+   "cargo": "coal",
+   "type": "schooner",
+   "location": null
+  }
+ },
+ {
+  "id": "R031",
+  "year": "2014",
+  "source_text": "Year 2014. * 1 February \u2013 trawler Le Sillon () went aground at Park Head near Porthcothan Bay after losing power and steering approximately 5 miles off Trevose Head. All six of the crew were safely rescued. Five crew members were recovered by a rescue helicopter from RNAS Culdrose, the skipper was picked up by the Padstow Lifeboat.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Le Sillon",
+   "date": "2014",
+   "tonnage": null,
+   "cargo": null,
+   "type": "trawler",
+   "location": "Park Head near Porthcothan Bay"
+  }
+ },
+ {
+  "id": "R032",
+  "year": "1810",
+  "source_text": "Year 1810. * 21 December \u2013 Eudora () en route from Norfolk, Virginia, to London carrying tobacco leaf wrecked near Efford, Bude. Some of her fixtures and cargo were salvaged and sold at Bude.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Eudora",
+   "date": "1810",
+   "tonnage": null,
+   "cargo": "tobacco leaf",
+   "type": null,
+   "location": "near Efford, Bude"
+  }
+ },
+ {
+  "id": "R033",
+  "year": "1810",
+  "source_text": "Year 1810. * 21 December \u2013 Price() wrecked near Bude Haven while bound for Chichester from Waterford with a cargo of beef, butter, lard and oats. A second report says she was driven ashore at her home port of Padstow.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Price",
+   "date": "1810",
+   "tonnage": null,
+   "cargo": "beef, butter, lard and oats",
+   "type": null,
+   "location": "near Bude Haven"
+  }
+ },
+ {
+  "id": "R034",
+  "year": "1816",
+  "source_text": "Year 1816. * 15 September \u2013 twelve gun schooner Whiting () on her way to patrol the Irish Sea took refuge from a gale and tried to enter Padstow harbour without a pilot. She grounded on the Doom Bar on an ebb tide The officer in charge Lt John Jackson was court\u2013martialled for negligence and three of the crew received fifty lashes for desertion.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Whiting",
+   "date": "1816",
+   "tonnage": null,
+   "cargo": null,
+   "type": "twelve gun schooner",
+   "location": "Doom Bar, Padstow"
+  }
+ },
+ {
+  "id": "R035",
+  "year": "1819",
+  "source_text": "Year 1819. * 20 February (first report) \u2013 Bristol sloop Friends wrecked at Bude Haven with the loss of the Master.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Friends",
+   "date": "1819",
+   "tonnage": null,
+   "cargo": null,
+   "type": "sloop",
+   "location": "Bude Haven"
+  }
+ },
+ {
+  "id": "R036",
+  "year": "1826",
+  "source_text": "Year 1826. * 12 April \u2013 the Giraffa (or Geraffa) () of Scarborough carrying oats from Cork to London was driven onshore in Bude Bay during a north\u2013west gale with the loss of the ship's boy. Scheduled Ancient Monument no. 905276.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Giraffa",
+   "date": "1826",
+   "tonnage": null,
+   "cargo": "oats",
+   "type": null,
+   "location": "Bude Bay"
+  }
+ },
+ {
+  "id": "R037",
+  "year": "1836",
+  "source_text": "Year 1836. * 2 April \u2013 brig Ocean of Newport entered Padstow harbour in a strong NW gale on a heavy sea. She hit the sloop Margaretta and Esther and capsized with the loss of all six crew.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Ocean",
+   "date": "1836",
+   "tonnage": null,
+   "cargo": null,
+   "type": "brig",
+   "location": "Padstow harbour"
+  }
+ },
+ {
+  "id": "R038",
+  "year": "1836",
+  "source_text": "Year 1836. * 17 October \u2013 Exeter schooner Thomas and Nancy was run down by the Dartmouth smack Rebecca which brought the crew into Padstow.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Thomas and Nancy",
+   "date": "1836",
+   "tonnage": null,
+   "cargo": null,
+   "type": "schooner",
+   "location": null
+  }
+ },
+ {
+  "id": "R039",
+  "year": "1836",
+  "source_text": "Year 1836. * 26 October \u2013 schooner Progress of Beaumaris went ashore at Bude. The crew of four were saved.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Progress",
+   "date": "1836",
+   "tonnage": null,
+   "cargo": null,
+   "type": "schooner",
+   "location": "Bude"
+  }
+ },
+ {
+  "id": "R040",
+  "year": "1836",
+  "source_text": "Year 1836. * 23 November \u2013 whilst entering Padstow harbour the smack Britannia of Jersey collided with a schooner. Three men from the smack survived.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Britannia",
+   "date": "1836",
+   "tonnage": null,
+   "cargo": null,
+   "type": "smack",
+   "location": "Padstow harbour"
+  }
+ },
+ {
+  "id": "R041",
+  "year": "1836",
+  "source_text": "Year 1836. * schooner Jane sank whilst attempting to enter Padstow harbour. She had lost her main boom, foretop sail and boat. Three of the crew were saved by the Dewdrop.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Jane",
+   "date": "1836",
+   "tonnage": null,
+   "cargo": null,
+   "type": "schooner",
+   "location": "Padstow harbour"
+  }
+ },
+ {
+  "id": "R042",
+  "year": "1841",
+  "source_text": "Year 1841. *5 March Brilliant ( wrecked at Watergate Bay. The schooner from Penzance, Jenkins master, was returning homeward bound from Boscastle with slates. Despite a rescue bid from the Newquay schooner Sisters, all crew were lost.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Brilliant",
+   "date": "1841",
+   "tonnage": null,
+   "cargo": "slates",
+   "type": "schooner",
+   "location": "Watergate Bay"
+  }
+ },
+ {
+  "id": "R043",
+  "year": "1843",
+  "source_text": "Year 1843. * 15 January \u2013 St Ives schooner Phoenix wrecked at Stanbury, Morwenstow en route from Gloucester to Plymouth with the loss of all lives.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Phoenix",
+   "date": "1843",
+   "tonnage": null,
+   "cargo": null,
+   "type": "schooner",
+   "location": "Stanbury, Morwenstow"
+  }
+ },
+ {
+  "id": "R044",
+  "year": "1843",
+  "source_text": "Year 1843. * 15 or 16 January \u2013 a galliot from Schiedam, the Elizabeth Aletta () carrying rock salt, driven onto the sands at Crackington Haven. Some of her crew of twelve climbed the rigging and were lost when it collapsed into the sea. Several bodies are interred in St Gennys churchyard. A Scheduled Ancient Monument no. 1192970.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Elizabeth Aletta",
+   "date": "1843",
+   "tonnage": null,
+   "cargo": "rock salt",
+   "type": "galliot",
+   "location": "Crackington Haven"
+  }
+ },
+ {
+  "id": "R045",
+  "year": "1843",
+  "source_text": "Year 1843. * 7 September \u2013 brig Caledonia () with grain was lost at Sharpnose Point, Morwenstow. She was on a year-long voyage from Rio and Odesa, and was two days away from her destination of Gloucester when she wrecked on Sharpnose Point, Morwenstow with the loss of all the crew bar one. One of the memorials in Morwenstow churchyard was the white figurehead of the Caledonia. The captain and crew are buried in the churchyard. In 2004 the figurehead was removed for conservation and placed in the Church of St Morwenna and St John the Baptist in 2008. A replica is in the churchyard.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Caledonia",
+   "date": "1843",
+   "tonnage": null,
+   "cargo": "grain",
+   "type": "brig",
+   "location": "Sharpnose Point, Morwenstow"
+  }
+ },
+ {
+  "id": "R046",
+  "year": "1843",
+  "source_text": "Year 1843. * 17 October \u2013 all six crew drowned when the Fishguard brig Hope () went ashore between Port Quin and Pentire Point.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Hope",
+   "date": "1843",
+   "tonnage": null,
+   "cargo": null,
+   "type": "brig",
+   "location": "between Port Quin and Pentire Point"
+  }
+ },
+ {
+  "id": "R047",
+  "year": "1843",
+  "source_text": "Year 1843. * 17 October \u2013 schooner Ceres () of Waterford on voyage from Portsmouth to Wales sank on the Greenaway rocks, near Polzeath. Her crew were saved.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Ceres",
+   "date": "1843",
+   "tonnage": null,
+   "cargo": null,
+   "type": "schooner",
+   "location": "Greenaway rocks, near Polzeath"
+  }
+ },
+ {
+  "id": "R048",
+  "year": "1843",
+  "source_text": "Year 1843. * 28 October \u2013 brig Favorite () of Sunderland, in the company of Alonzo, grounded near Bude breakwater while en route from Cardiff to Rotterdam with iron.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Favorite",
+   "date": "1843",
+   "tonnage": null,
+   "cargo": "iron",
+   "type": "brig",
+   "location": "near Bude breakwater"
+  }
+ },
+ {
+  "id": "R049",
+  "year": "1852",
+  "source_text": "Year 1852. * 12 August \u2013 schooner Primrose () of Truro lost her bowsprit and masts in a heavy sea. She was heading for Neath, from her home port with copper ore and went aground at Higher Sharpnose Point.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "Primrose",
+   "date": "1852",
+   "tonnage": null,
+   "cargo": "copper ore",
+   "type": "schooner",
+   "location": "Higher Sharpnose Point"
+  }
+ },
+ {
+  "id": "R050",
+  "year": "1854",
+  "source_text": "Year 1854. * 21 January \u2013 barque John Taylor lost near Park Head.",
+  "for_leif_check": false,
+  "gold": {
+   "ship_name": "John Taylor",
+   "date": "1854",
+   "tonnage": null,
+   "cargo": null,
+   "type": "barque",
+   "location": "near Park Head"
+  }
+ }
+]

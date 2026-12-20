@@ -1,0 +1,122 @@
+name,lat,lon,cat,sunk,status,cargo,ton,type,unnamed
+HMS MEDEA,50.56499,-4.93107,Wreck showing any portion of hull or superstructure,19390128,lifted,n/a,540,minelayer,False
+WELBURY,50.97967,-4.53612,Wreck showing any portion of hull or superstructure,19000430,dead,"ferrous elements and ores: unrefined and refined,ore",1847,steam ship,False
+SJOFNA,50.94051,-4.55195,Wreck showing any portion of hull or superstructure,19441123,dead,clay products,619,steam ship,False
+GOLIATH,50.96162,-4.53834,Wreck showing any portion of hull or superstructure,19690316,dead,n/a,50,trawler,False
+MANIFOUR,50.72053,-4.65443,Wreck showing any portion of hull or superstructure,19770219,dead,n/a,n/a,barge,False
+MARIA ASUMPTA,50.58721,-4.93607,Wreck showing any portion of hull or superstructure,19950531,n/a,n/a,127,sailing vessel,False
+JOHANNA,51.01967,-4.52556,Wreck showing any portion of hull or superstructure,19821231,n/a,grain,978,carrier,False
+RFA GREEN RANGER,50.97884,-4.53612,Wreck showing any portion of hull or superstructure,19621117,dead,n/a,3500,tanker,False
+SPHENE (PROBABLY),50.60262,-4.88613,Dangerous wreck,19460205,n/a,coal,815,steam ship,False
+BRABANT,50.9071,-4.67603,Non-dangerous wreck,19420613,n/a,ballast,345,merchant vessel,False
+DILIGENT,50.8162,-4.76375,Non-dangerous wreck,19170412,n/a,"general and mixed goods,personnel",2184,steam ship,False
+TOWNELEY,50.86325,-4.82365,Non-dangerous wreck,19180131,n/a,ballast,2476,steam ship,False
+PALLION (PROBABLY),51.0943,-4.79883,Non-dangerous wreck,18731105,n/a,coal,1146,steam ship,False
+FLORENCE REYNOLDS,51.01852,-4.73497,Non-dangerous wreck,19431202,n/a,ballast,397,steam ship,False
+BALVENIE (POSSIBLY),51.05218,-4.74857,Non-dangerous wreck,19160724,n/a,railway: stock and construction materials,872,steam ship,False
+TENERIFFA (POSSIBLY),51.02508,-4.8372,Non-dangerous wreck,19400226,n/a,n/a,5655,motor vessel,False
+ST CROIX,50.91718,-4.73443,Dangerous wreck,19171212,dead,n/a,2530,steam ship,False
+THISTLEMOR,51.06527,-4.40345,Dangerous wreck,19091202,n/a,coal,4008,steam ship,False
+MARGUERITE PRY,50.80527,-4.89772,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,False
+MARIE ELAINE (POSSIBLY),51.00157,-4.37808,Dangerous wreck,19900326,n/a,n/a,n/a,fishing vessel,False
+NORTHFIELD (POSSIBLY),50.97743,-4.6133,Dangerous wreck,19180303,n/a,coal,2099,steam ship,False
+CLANGULA (PROBABLY),50.94558,-4.5984,Dangerous wreck,19171119,n/a,general and mixed goods,1755,steam ship,False
+QUEENSWOOD (PART OF)(POSSIBLY),50.95197,-4.6422,Dangerous wreck,19170216,n/a,ballast,2701,steam ship,False
+DEPUTIE GASTON DUMESNIL (POSSIBLY),50.71283,-4.97372,Non-dangerous wreck,19211106,n/a,coal,2329,steam ship,False
+SWAINBY (PROBABLY),50.9474,-4.69303,Non-dangerous wreck,19061122,n/a,coal,3653,steam ship,False
+LISA MARIA,50.7333,-4.8339,Non-dangerous wreck,19930104,n/a,n/a,n/a,fishing vessel,False
+EZRA WESTON (BOW SECTION),50.71332,-4.96555,Non-dangerous wreck,19440808,n/a,"vehicles,general and mixed goods",7176,steam ship,False
+DRUMCREE,50.68054,-4.99829,Dangerous wreck,19150518,dead,ballast,4052,steam ship,False
+BOGSTAD,50.79038,-4.8613,Non-dangerous wreck,19181106,n/a,"ferrous elements and ores: unrefined and refined,ore",1589,steam ship,False
+PEARN PRIDE (POSSIBLY),50.73533,-4.86808,Non-dangerous wreck,19910921,n/a,n/a,n/a,fishing vessel,False
+BRISK (PROBABLY),50.76167,-4.99203,Non-dangerous wreck,19180607,n/a,"coal,flammable liquids and gases",1662,steam ship,False
+WISBECH,50.72553,-4.88441,Dangerous wreck,19170814,dead,"rubber,metal: concentrate and products,flammable liquids and gases",1282,steam ship,False
+CHRISANDE,50.88385,-4.83442,Non-dangerous wreck,19941124,dead,n/a,42,fishing vessel,False
+SKOPELOS SKY (AFTER PART),50.59023,-4.87572,Dangerous wreck,19791215,n/a,"containers,oil,metal: concentrate and products",1652,carrier,False
+SARAH ANDERSON (POSSIBLY),50.64593,-4.77195,Dangerous wreck,18861017,n/a,"metal: concentrate and products,chemicals,ore",589,sailing vessel,False
+EZRA WESTON (STERN SECTION),50.72115,-4.94897,Non-dangerous wreck,19440808,n/a,"vehicles,general and mixed goods",7176,steam ship,False
+DUMFRIES,50.74263,-4.99132,Non-dangerous wreck,19150519,n/a,coal,4121,steam ship,False
+LCI(L)99,50.9333,-4.74167,Non-dangerous wreck,19440814,n/a,n/a,n/a,landing craft,False
+N VERBERCKMOES (POSSIBLY),50.78933,-4.77923,Non-dangerous wreck,19170814,n/a,coal,1353,steam ship,False
+ST GEORGES,50.78108,-4.63166,Dangerous wreck,19180717,dead,coal,633,steam ship,False
+GREGYNOG,50.78386,-4.72193,Dangerous wreck,19180418,dead,coal,1701,steam ship,False
+GREGYNOG,50.83262,-4.87492,Non-dangerous wreck,19180418,n/a,coal,1701,steam ship,False
+SHAD THAMES,50.82642,-4.79755,Non-dangerous wreck,19180315,n/a,ballast,549,steam ship,False
+GIRDLENESS,50.76233,-4.68603,Dangerous wreck,19180502,n/a,coal,3018,steam ship,False
+CASTOR 1,50.5961,-4.83523,Dangerous wreck,19801126,n/a,ballast,500,carrier,False
+CAMELOT CHALLENGER (POSSIBLY),50.5746,-4.93625,Dangerous wreck,19820105,n/a,n/a,n/a,fishing vessel,False
+SVINT,50.64182,-4.95315,Non-dangerous wreck,19410711,n/a,coal,1174,steam ship,False
+GERMAINE,50.61452,-4.93053,Non-dangerous wreck,19180310,n/a,"general and mixed goods,coal",1428,steam ship,False
+HMCS REGINA,50.71282,-4.97372,Non-dangerous wreck,19440808,n/a,n/a,925,corvette,False
+ANGELE (POSSIBLY),50.56267,-4.9364,Dangerous wreck,19111113,n/a,"construction materials,clay products,coal",97,sailing vessel,False
+ARTHURTOWN,50.57022,-4.9571,Dangerous wreck,19440807,n/a,"scrap metal,metal: concentrate and products",527,motor vessel,False
+EMPIRE OTTER,50.6672,-4.85108,Dangerous wreck,19410216,dead,oil,4670,tanker,False
+SWEET ANNETT,51.01717,-4.60111,Non-dangerous wreck,19790809,dead,n/a,n/a,yacht,False
+MARSOUIN,50.90885,-4.71776,Non-dangerous wreck,19180206,dead,ballast,55,sailing vessel,False
+WILLIAM,50.77636,-4.72887,Non-dangerous wreck,19170911,dead,coal,60,sailing vessel,False
+FLORA,50.75886,-4.68026,Dangerous wreck,19180528,dead,ballast,209,sailing vessel,False
+PAGANINA,50.57832,-4.95495,Dangerous wreck,19921129,dead,n/a,n/a,fishing vessel,False
+ROSY CROSS,50.76719,-4.73442,Non-dangerous wreck,19170911,dead,n/a,25,sailing vessel,False
+POLBRAE,50.81719,-4.68443,Non-dangerous wreck,19180504,dead,coal,1087,steam ship,False
+RADYR,51.01717,-4.53445,Dangerous wreck,19241207,dead,coal,2357,steam ship,False
+MOLIERE,51.01884,-4.57445,Dangerous wreck,19180527,dead,ballast,1545,steam ship,False
+POITIERS (PART OF)(POSSIBLY),50.97587,-4.61292,Dangerous wreck,19180428,n/a,ballast,2045,steam ship,False
+RIMFAKSE (POSSIBLY),50.91329,-4.59833,Dangerous wreck,19180428,dead,"ferrous elements and ores: unrefined and refined,ore",1119,steam ship,False
+DALEGARTH FORCE (PROBABLY),50.84969,-4.70804,Dangerous wreck,19180418,dead,n/a,684,steam ship,False
+HMHS REWA,50.91342,-4.9637,Non-dangerous wreck,19180104,n/a,n/a,7308,hospital ship,False
+REWA,50.92551,-4.9844,Non-dangerous wreck,19180104,dead,n/a,7308,liner,False
+RAJAH,51.08383,-4.58445,Non-dangerous wreck,18961208,dead,coal,1256,sailing vessel,False
+KINDLY LIGHT,50.65054,-4.80108,Non-dangerous wreck,19180201,dead,n/a,116,sailing vessel,False
+ADUR II,51.02995,-4.54945,Dangerous wreck,19460810,dead,n/a,n/a,tug,False
+GURLI,51.09216,-4.64278,Non-dangerous wreck,19171126,dead,coal,542,steam ship,False
+BELMONT,50.56721,-4.94523,Wreck showing any portion of hull or superstructure,19200426,lifted,coke,169,sailing vessel,False
+ISLAND MAID,50.56322,-4.93655,Dangerous wreck,19111113,n/a,coal,110,sailing vessel,False
+n/a,50.84683,-4.73015,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.9763,-4.7167,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.72117,-4.76953,Dangerous wreck,n/a,n/a,n/a,n/a,steam ship,True
+n/a,50.86085,-4.67678,Dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.60958,-4.99823,Non-dangerous wreck,n/a,n/a,n/a,n/a,barge,True
+n/a,50.74285,-4.88503,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.64427,-4.9057,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.67558,-4.85875,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.8643,-4.85945,Non-dangerous wreck,n/a,n/a,n/a,n/a,steam ship,True
+n/a,50.98462,-4.74755,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.9426,-4.86468,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.99802,-4.96928,Non-dangerous wreck,19980503,n/a,n/a,n/a,barge,True
+n/a,51.06383,-4.46973,Dangerous wreck,n/a,n/a,n/a,4000,n/a,True
+n/a,50.99445,-4.88583,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,51.00788,-4.59345,Dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.82447,-4.94703,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.74823,-4.94612,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.81719,-4.96274,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.72553,-4.95107,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.73918,-4.8098,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.75053,-4.74998,Dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.71387,-4.94774,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.93655,-4.77175,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.724,-4.9424,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.74887,-4.92885,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.7422,-4.89108,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.88718,-4.79498,Dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.97615,-4.82983,Non-dangerous wreck,n/a,n/a,ballast,n/a,n/a,True
+n/a,50.85148,-4.62567,Dangerous wreck,19180502,n/a,n/a,n/a,steam ship,True
+n/a,50.80148,-4.8287,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.7102,-4.85273,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.6797,-4.90274,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.59777,-4.97606,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.9019,-4.67443,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.83385,-4.97607,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.81247,-4.91052,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.99217,-4.62444,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.59221,-4.9969,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.59027,-4.9794,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.76775,-4.9044,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.99697,-4.97267,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.99625,-4.97122,Non-dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.97551,-4.56223,Dangerous wreck,19180428,dead,n/a,n/a,n/a,True
+n/a,50.61776,-4.85441,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.59888,-4.99773,Dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.63721,-4.82886,Non-dangerous wreck,n/a,dead,n/a,n/a,n/a,True
+n/a,50.99698,-4.86575,Non-dangerous wreck,n/a,n/a,n/a,n/a,steam ship,True
+n/a,50.95122,-4.61927,Dangerous wreck,n/a,n/a,n/a,n/a,n/a,True
+n/a,50.83586,-4.56123,Distributed remains of wreck,n/a,n/a,n/a,n/a,n/a,True

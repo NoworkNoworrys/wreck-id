@@ -1,0 +1,79 @@
+[
+ {
+  "ship": "Caledonia (1843)",
+  "corrected_name": "Caledonia",
+  "verdict": "plausible",
+  "confidence": "medium",
+  "why": "The source names the brig Caledonia as lost at Sharpnose Point, Morwenstow, on 7 September 1843. The wreck position (50.836, -4.561) is within a few hundred metres of Sharpnose Point (about 50.833, -4.560). The proposed entity is the wrecked vessel itself, not an attacker or other party. The locality is a specific named headland, and a 'distributed remains' charting suits a wreck broken up on a rocky shore. Confidence is only medium because other vessels have been lost along this stretch of coast and the source gives no coordinates.",
+  "wreck_idx": 62,
+  "proposed": "Caledonia",
+  "dist_km": 0.47,
+  "year": "1843"
+ },
+ {
+  "verdict": "plausible",
+  "why": "Crackington Haven is at about 50.75N, 4.63W. Ten to twelve nautical miles north of it gives roughly 50.92-50.95N, which matches the wreck at 50.951N, 4.619W, about 3 nm \u2026[output truncated]",
+  "wreck_idx": 61,
+  "proposed": "Elna E",
+  "dist_km": 0.91,
+  "year": "1941",
+  "ship": "Elna E (1941)",
+  "corrected_name": null,
+  "confidence": "medium",
+  "truncated": true
+ },
+ {
+  "verdict": "wrong_entity",
+  "why": "The candidate is the attacking submarine, not the sunken vessel. U-53 under Hans Rose survived the war and surrendered, so it cannot be a wreck here. The source says a trawler was sunk 8 miles north of Trevose Head. That is roughly 50.68N, 5.03W, which fits the wreck position, so the trawler is the likely identity. Its name is blank in the excerpt and must be looked up separately. The '1918' date also looks doubtful, since Rose's Feb patrol off \u2026[output truncated]",
+  "wreck_idx": 9,
+  "proposed": "U-53",
+  "dist_km": 1.11,
+  "year": "1918",
+  "ship": "U-53 (1918)",
+  "corrected_name": "Unnamed trawler sunk by gunfire from U-53 on 6 February (name missing from the source text)",
+  "confidence": "high",
+  "truncated": true
+ },
+ {
+  "verdict": "plausible",
+  "why": "The named entity is the sunk sailing ship, not the attacking U-boat, so the entity is right. Trevose Head is at about 50.55N, 5.03W. The wreck at 50.871N, 5.041W lies about 19 nautical miles due north of it, which fits '20 miles north of Trevose Head'. However, the source gives only a rough distance and bearing and no coordinates. Any wreck in that stretch of sea could fit, and the n \u2026[output truncated]",
+  "wreck_idx": 26,
+  "proposed": "Maria Jose",
+  "dist_km": 1.24,
+  "year": "1918",
+  "ship": "Maria Jose (1918)",
+  "corrected_name": null,
+  "confidence": "low",
+  "truncated": true
+ },
+ {
+  "ship": "Dumfries (1915)",
+  "corrected_name": "Dumfries",
+  "verdict": "plausible",
+  "confidence": "medium",
+  "why": "The source names the sunk vessel, Dumfries, and not the attacker U-27. Trevose Head is at about 50.55N, 5.03W. A point 13 nautical miles due north would be near 50.75N, 5.03W, which matches the wreck position of 50.754, -5.024 closely. The source gives only a distance and bearing from a headland, so the match is approximate. Other wrecks could lie nearby, which is why confidence is medium rather than high.",
+  "wreck_idx": 33,
+  "proposed": "Dumfries",
+  "dist_km": 1.31,
+  "year": "1915"
+ },
+ {
+  "ship": "Acacia (1916)",
+  "corrected_name": null,
+  "verdict": "rejected",
+  "confidence": "medium",
+  "why": "The source says only that the ketch Acacia was wrecked at Northcott Mouth, a beach and cove on the coast north of Bude, Cornwall (roughly 50.85N, -4.56W). The charted wreck is at -4.626W, about 4\u20135 km offshore in Bude Bay. A ketch wrecked at the shore would not be charted that far out. The source gives no coordinates and no evidence of the vessel foundering offshore, so it cannot support this position. I am working from approximate coordinates for Northcott Mouth, so the confidence is medium.",
+  "wreck_idx": 35,
+  "proposed": "Acacia",
+  "dist_km": 1.71,
+  "year": "1916"
+ },
+ {
+  "verdict": "error",
+  "why": "",
+  "wreck_idx": 1,
+  "proposed": "Aleppo Merchant",
+  "dist_km": 1.72,
+  "year": "1658"
+ }
+]

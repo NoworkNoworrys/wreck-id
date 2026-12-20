@@ -1,0 +1,68 @@
+[
+ {
+  "name": "Poitiers",
+  "raw": "```json\n{\n  \"verdict\": \"unresolved\",\n  \"confidence\": \"medium\",\n  \"position_consistent\": true,\n  \"why\": \"The position is plausible but not decisive, and the sources point to two candidates. (1) Position: Hartland Point is at about 51.018N, 4.526W. Four nautical miles SW of it is roughly 50.97N, 4.60W. The unnamed wreck at 50.976, -4.562 is about 5 km (about 2.9 nm) SSW of the point, so it is within about 1 nm of the Wikipedia description. That is loose but compatible. (2) The chart already has a separate named entry, 'POITIERS (PART OF)(POSSIBLY)', at 50.976, -4.613. That entry sits almost exactly at the '4 nm SW' point and has the same date and latitude. It is about 3.6 km due west of the unnamed wreck, not 5.6 km WNW as the claim says. The named entry looks like the chart's own Poitiers attribution, so assigning Poitiers to the unnamed wreck as well would double-count one ship. (3) U-60 sank two ships that day in the same sea area, Poitiers (2,045 GRT) and Rimfakse (1,119 GRT, Norwegian). The unnamed wreck could just as well be Rimfakse, or another part of Poitiers. The sources give no wreck dimensions or tonnage, no Rimfakse position, and no survey data to separate them. The claim therefore rests on date and rough proximity only.\",\n  \"alternatives\": [\n    \"Rimfakse (Norwegian steamer, 1,119 GRT), also sunk by U-60 on 28 Apr 1918 in the same area\",\n    \"Another section of the Poitiers wreck (the chart's 'PART OF' note suggests a broken or dispersed wreck)\",\n    \"An unrelated earlier or later casualty in the Hartland / Bideford Bay approaches\"\n  ]\n}\n```",
+  "json": {
+   "verdict": "unresolved",
+   "confidence": "medium",
+   "position_consistent": true,
+   "why": "The position is plausible but not decisive, and the sources point to two candidates. (1) Position: Hartland Point is at about 51.018N, 4.526W. Four nautical miles SW of it is roughly 50.97N, 4.60W. The unnamed wreck at 50.976, -4.562 is about 5 km (about 2.9 nm) SSW of the point, so it is within about 1 nm of the Wikipedia description. That is loose but compatible. (2) The chart already has a separate named entry, 'POITIERS (PART OF)(POSSIBLY)', at 50.976, -4.613. That entry sits almost exactly at the '4 nm SW' point and has the same date and latitude. It is about 3.6 km due west of the unnamed wreck, not 5.6 km WNW as the claim says. The named entry looks like the chart's own Poitiers attribution, so assigning Poitiers to the unnamed wreck as well would double-count one ship. (3) U-60 sank two ships that day in the same sea area, Poitiers (2,045 GRT) and Rimfakse (1,119 GRT, Norwegian). The unnamed wreck could just as well be Rimfakse, or another part of Poitiers. The sources give no wreck dimensions or tonnage, no Rimfakse position, and no survey data to separate them. The claim therefore rests on date and rough proximity only.",
+   "alternatives": [
+    "Rimfakse (Norwegian steamer, 1,119 GRT), also sunk by U-60 on 28 Apr 1918 in the same area",
+    "Another section of the Poitiers wreck (the chart's 'PART OF' note suggests a broken or dispersed wreck)",
+    "An unrelated earlier or later casualty in the Hartland / Bideford Bay approaches"
+   ]
+  },
+  "usage": {
+   "prompt_tokens": 505,
+   "completion_tokens": 1380,
+   "total_tokens": 1885,
+   "cost": 0.01481,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.01481,
+    "upstream_inference_prompt_cost": 0.00101,
+    "upstream_inference_completions_cost": 0.0138
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 727,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "name": "Girdleness",
+  "raw": "```json\n{\n  \"verdict\": \"unresolved\",\n  \"confidence\": \"medium\",\n  \"position_consistent\": false,\n  \"why\": \"The sources identify the ship and date (Girdleness, 3,018 GRT, sunk by U-60 on 2 May 1918 in Bude Bay), but none of them supports assigning her to this unnamed wreck. (1) The unnamed wreck at 50.851, -4.626 is about 7 km SE of the Wikipedia position (50.90, -4.683) and about 11 km NNE of the position in the Cornwall FHS list (50.75, -4.683). It matches neither. (2) The chart already carries a wreck named 'GIRDLENESS' at 50.762, -4.686. That agrees closely with the Cornwall FHS coordinates (~1.5 km), so the named chart entry is already the best match for Girdleness. Assigning the same ship to a second wreck 11 km away would double-count her. (3) The two source positions disagree with each other by about 17 km in latitude (50\u00b054\u2032 vs 50\u00b045\u2032). The Cornwall FHS description ('1.5 miles NW of Combeck Point') does not obviously fit 50\u00b045\u2032N either, so the source positions are loose and the loss position of 2 May 1918 is uncertain. The unnamed wreck lies between the two source positions, so it is not excluded, but the evidence is only loose proximity. (4) Tonnage, type and date are consistent for Girdleness in general, but nothing ties them to this specific charted object. The 'dangerous wreck' is a chart feature of unknown identity. It could be another vessel, an older wreck, or a duplicate or mispositioned entry for Girdleness. The claim is not proven and is not clearly disproven, because the source positions are unreliable.\",\n  \"alternatives\": [\n    \"The named 'GIRDLENESS' chart wreck at 50.762, -4.686 is the better match for Girdleness.\",\n    \"Another vessel lost in",
+  "json": null,
+  "usage": {
+   "prompt_tokens": 532,
+   "completion_tokens": 1500,
+   "total_tokens": 2032,
+   "cost": 0.016064,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.016064,
+    "upstream_inference_prompt_cost": 0.001064,
+    "upstream_inference_completions_cost": 0.015
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 848,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

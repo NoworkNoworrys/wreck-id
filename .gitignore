@@ -1,1 +1,5 @@
 .DS_Store
+
+# Throwaway HTTP cache from the photograph search (546 files, ~5 MB of raw
+# Wikipedia/Commons API responses). Regenerate by re-running the search.
+cache/photo_api/

@@ -1,5 +1,17 @@
 # Wreck Identification — Handoff for Claude
 
+> ### ⚠ KEEP THIS REPOSITORY PRIVATE
+> `data/` and `dashboard/` hold the **exact charted positions of unidentified
+> wrecks**, including shallow ones that have never been dived. Publishing those
+> invites looting, which is why the project's standing rules say to keep them
+> private. Do not make this repo public, do not publish the dashboard, and do not
+> paste positions into anything public.
+>
+> The wreck positions themselves come from the UKHO/EMODnet layer under the Open
+> Government Licence, so the licence does not forbid it — the restraint is
+> deliberate, and Leif's call to change.
+
+
 Leif (Morgan) is building an AI pipeline to find unnamed shipwrecks off north Cornwall and match them against historical records so he can dive them. I (Hermes, running on his VPS) did Phases 0–3. This package is everything. You (Claude on his Mac) pick up from here.
 
 ## What this project does

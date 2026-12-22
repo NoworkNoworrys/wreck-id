@@ -1,15 +1,10 @@
 # Wreck Identification — Handoff for Claude
 
-> ### ⚠ KEEP THIS REPOSITORY PRIVATE
-> `data/` and `dashboard/` hold the **exact charted positions of unidentified
-> wrecks**, including shallow ones that have never been dived. Publishing those
-> invites looting, which is why the project's standing rules say to keep them
-> private. Do not make this repo public, do not publish the dashboard, and do not
-> paste positions into anything public.
->
-> The wreck positions themselves come from the UKHO/EMODnet layer under the Open
-> Government Licence, so the licence does not forbid it — the restraint is
-> deliberate, and Leif's call to change.
+> This repository is **public**. It includes the exact charted positions of the
+> wrecks, which come from the UKHO/EMODnet layer under the Open Government
+> Licence. The project held them back for a while over looting concerns; Leif
+> decided on 22 Dec 2026 to publish. No dive advice, and finds go to the
+> Receiver of Wreck.
 
 
 Leif (Morgan) is building an AI pipeline to find unnamed shipwrecks off north Cornwall and match them against historical records so he can dive them. I (Hermes, running on his VPS) did Phases 0–3. This package is everything. You (Claude on his Mac) pick up from here.
@@ -80,7 +75,7 @@ OpenRouter API key is in Leif's `~/.hermes/.env` on the VPS. For the bake-off / 
 - No source, no claim. Every candidate carries a source id + quote. Label low/medium/high confidence, never state as fact.
 - Different-model Skeptic for verification (Claude Sonnet, not the same family as DeepSeek or Qwen).
 - Don't scrape Wrecksite.eu or British Newspaper Archive — terms ban automated access.
-- Keep exact wreck positions private (looting risk). Never post publicly.
+- Wreck positions are public as of 22 Dec 2026 (Leif's call) — the UKHO/EMODnet source is Open Government Licence.
 - No dive advice. Leif checks protection status, reports finds to Receiver of Wreck, removes nothing.
 - Spending caps: stop at 80% and report.
 

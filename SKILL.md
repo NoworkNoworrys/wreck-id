@@ -60,7 +60,7 @@ Prose places are not positions: "ten miles north of Bude" geocodes to a multi-km
 - No source, no claim: every candidate carries a source id + a short quote; label low/med/high confidence, never state an ID as fact.
 - Skeptic runs on a different model family from the Matcher and sees only the claim + quoted source.
 - Do not scrape Wrecksite.eu or the British Newspaper Archive — terms ban automated access; manual cross-check only.
-- Keep exact positions of unidentified/protected wrecks private until Leif decides (looting risk).
+- Exact positions were held back pending Leif's decision; on 22 Dec 2026 he decided to publish them (UKHO/EMODnet, Open Government Licence).
 - No dive advice: Leif checks a site's protection status, reports finds to the Receiver of Wreck, removes nothing.
 
 ## Spending rule (hard, Leif-specific)

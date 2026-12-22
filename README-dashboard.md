@@ -51,4 +51,5 @@ only where the source ties the image to the vessel by loss date or an explicit
 identifier. `data/photos.json` is the source of truth and also records what was
 rejected and why.
 
-⚠ Contains exact charted positions of unidentified wrecks. Do not publish.
+Contains the exact charted positions of unidentified wrecks, published under the
+Open Government Licence (Leif's decision, 22 Dec 2026).

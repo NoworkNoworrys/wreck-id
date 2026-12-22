@@ -1,0 +1,64 @@
+#,lat,lon,category,date_sunk,status,best_candidate,candidate_year,distance_km,confidence,all_candidates
+1,50.84683,-4.73015,Non-dangerous wreck,n/a,n/a,Elna E,1941,13.06,medium,Elna E (1941) 13.06km | Tilly (1906) 21.65km | Maria Jose (1918) 21.65km
+2,50.51572,-5.0345,Dangerous wreck,n/a,n/a,Aleppo Merchant,1658,1.72,medium,Aleppo Merchant (1658) 1.72km | Hemsley 1 (1969) 1.72km | Petrel of Leith (1886) 1.72km
+3,50.9763,-4.7167,Non-dangerous wreck,n/a,n/a,Elna E,1941,7.29,medium,Elna E (1941) 7.29km | Tilly (1906) 24.65km | Maria Jose (1918) 24.65km
+4,50.72117,-4.76953,Dangerous wreck,n/a,n/a,Flora,1918,3.08,medium,Flora (1918) 3.08km | Tilly (1906) 25.69km | Maria Jose (1918) 25.69km
+5,50.86085,-4.67678,Dangerous wreck,n/a,n/a,Acacia,1916,4.01,low,Acacia (1916) 4.01km | Elna E (1941) 9.93km | Tilly (1906) 25.16km
+6,50.60958,-4.99823,Non-dangerous wreck,n/a,n/a,U-55,1918,2.57,medium,U-55 (1918) 2.57km | Runswick (1918) 2.88km | Le Sillon (2014) 7.4km
+7,50.74285,-4.88503,Non-dangerous wreck,n/a,n/a,Dumfries,1915,10.74,medium,Dumfries (1915) 10.74km | Tilly (1906) 18.56km | Maria Jose (1918) 18.56km
+8,50.64427,-4.9057,Non-dangerous wreck,n/a,n/a,U-53,1918,9.9,medium,U-53 (1918) 9.9km | Magda (1915) 14.11km | Dumfries (1915) 16.08km
+9,50.74147,-5.05307,Non-dangerous wreck,n/a,n/a,Dumfries,1915,2.83,medium,Dumfries (1915) 2.83km | U-53 (1918) 6.91km | Tilly (1906) 15.54km
+10,50.68968,-5.02773,Non-dangerous wreck,n/a,n/a,U-53,1918,1.11,high,U-53 (1918) 1.11km | Dumfries (1915) 8.26km | Tilly (1906) 21.24km
+11,50.67558,-4.85875,Non-dangerous wreck,n/a,n/a,Milly,1918,3.76,medium,Milly (1918) 3.76km | Dumfries (1915) 15.77km | Tilly (1906) 25.92km
+12,50.8643,-4.85945,Non-dangerous wreck,n/a,n/a,Tilly,1906,12.38,medium,Tilly (1906) 12.38km | Maria Jose (1918) 12.38km | Dumfries (1915) 16.58km
+13,50.98462,-4.74755,Non-dangerous wreck,n/a,n/a,Elna E,1941,9.62,medium,Elna E (1941) 9.62km | Tilly (1906) 23.16km | Maria Jose (1918) 23.16km
+14,50.9426,-4.86468,Non-dangerous wreck,n/a,n/a,Tilly,1906,13.72,medium,Tilly (1906) 13.72km | Maria Jose (1918) 13.72km
+15,50.99802,-4.96928,Non-dangerous wreck,19980503,n/a,Tilly,1906,13.81,medium,Tilly (1906) 13.81km | Maria Jose (1918) 13.81km
+16,50.99445,-4.88583,Non-dangerous wreck,n/a,n/a,Tilly,1906,16.36,medium,Tilly (1906) 16.36km | Maria Jose (1918) 16.36km
+17,51.00788,-4.59345,Dangerous wreck,n/a,n/a,Shad Thames,1918,4.44,low,Shad Thames (1918) 4.44km | Dalegarth Force (1918) 4.44km | Gregynog (1918) 4.44km
+18,50.82447,-4.94703,Non-dangerous wreck,n/a,n/a,Tilly,1906,8.74,medium,Tilly (1906) 8.74km | Maria Jose (1918) 8.74km | Dumfries (1915) 9.1km
+19,50.74823,-4.94612,Non-dangerous wreck,n/a,n/a,Dumfries,1915,6.42,medium,Dumfries (1915) 6.42km | U-53 (1918) 9.75km | Tilly (1906) 15.97km
+20,50.70053,-5.05106,Non-dangerous wreck,n/a,dead,U-53,1918,2.53,medium,U-53 (1918) 2.53km | Dumfries (1915) 7.15km | Tilly (1906) 20.07km
+21,50.81719,-4.96274,Non-dangerous wreck,n/a,dead,Dumfries,1915,7.76,medium,Dumfries (1915) 7.76km | Tilly (1906) 8.65km | Maria Jose (1918) 8.65km
+22,50.72095,-5.0077,Non-dangerous wreck,n/a,n/a,U-53,1918,4.87,medium,U-53 (1918) 4.87km | Dumfries (1915) 5.12km | Tilly (1906) 17.86km
+23,50.72553,-4.95107,Non-dangerous wreck,n/a,dead,Dumfries,1915,7.23,medium,Dumfries (1915) 7.23km | U-53 (1918) 7.69km | Tilly (1906) 18.21km
+24,50.73918,-4.8098,Non-dangerous wreck,n/a,n/a,Dumfries,1915,16.01,medium,Dumfries (1915) 16.01km | Tilly (1906) 22.27km | Maria Jose (1918) 22.27km
+25,50.75053,-4.74998,Dangerous wreck,n/a,dead,Tilly,1906,24.65,medium,Tilly (1906) 24.65km | Maria Jose (1918) 24.65km
+26,50.71387,-4.94774,Non-dangerous wreck,n/a,dead,U-53,1918,7.12,medium,U-53 (1918) 7.12km | Dumfries (1915) 8.23km | Tilly (1906) 19.52km
+27,50.87052,-5.04106,Non-dangerous wreck,n/a,dead,Tilly,1906,1.24,high,Tilly (1906) 1.24km | Maria Jose (1918) 1.24km | Dumfries (1915) 11.87km
+28,50.83052,-5.00773,Non-dangerous wreck,n/a,dead,Tilly,1906,5.88,medium,Tilly (1906) 5.88km | Maria Jose (1918) 5.88km | Dumfries (1915) 7.63km
+29,50.93655,-4.77175,Non-dangerous wreck,n/a,n/a,Elna E,1941,10.25,medium,Elna E (1941) 10.25km | Tilly (1906) 19.41km | Maria Jose (1918) 19.41km
+30,50.724,-4.9424,Non-dangerous wreck,n/a,dead,Dumfries,1915,7.82,medium,Dumfries (1915) 7.82km | U-53 (1918) 8.06km | Tilly (1906) 18.57km
+31,50.74887,-4.92885,Non-dangerous wreck,n/a,n/a,Dumfries,1915,7.58,medium,Dumfries (1915) 7.58km | U-53 (1918) 10.61km | Tilly (1906) 16.41km
+32,50.7422,-4.89108,Non-dangerous wreck,n/a,dead,Dumfries,1915,10.34,medium,Dumfries (1915) 10.34km | Tilly (1906) 18.38km | Maria Jose (1918) 18.38km
+33,50.88718,-4.79498,Dangerous wreck,n/a,dead,Elna E,1941,13.44,medium,Elna E (1941) 13.44km | Tilly (1906) 16.78km | Maria Jose (1918) 16.78km
+34,50.75412,-5.02353,Non-dangerous wreck,n/a,n/a,Dumfries,1915,1.31,high,Dumfries (1915) 1.31km | U-53 (1918) 8.22km | Tilly (1906) 14.09km
+35,50.97615,-4.82983,Non-dangerous wreck,n/a,n/a,Elna E,1941,14.71,medium,Elna E (1941) 14.71km | Tilly (1906) 17.82km | Maria Jose (1918) 17.82km
+36,50.85148,-4.62567,Dangerous wreck,19180502,n/a,Acacia,1916,1.71,medium,Acacia (1916) 1.71km | Caledonia (1843) 4.78km | Primrose (1852) 4.78km
+37,50.80148,-4.8287,Non-dangerous wreck,n/a,n/a,Dumfries,1915,15.03,medium,Dumfries (1915) 15.03km | Tilly (1906) 16.89km | Maria Jose (1918) 16.89km
+38,50.53583,-4.89023,Wreck showing any portion of hull or superstructure,n/a,n/a,Letitia,1843,2.68,medium,Letitia (1843) 2.68km | Marco Primogenito (1878) 2.68km | Camel (1891) 2.68km
+39,50.66554,-5.05106,Non-dangerous wreck,n/a,dead,U-53,1918,2.05,medium,U-53 (1918) 2.05km | Dumfries (1915) 11.0km | Magda (1915) 13.24km
+40,50.53555,-4.8894,Wreck showing any portion of hull or superstructure,n/a,n/a,,,,,
+41,50.7102,-4.85273,Non-dangerous wreck,n/a,n/a,Dumfries,1915,14.08,medium,Dumfries (1915) 14.08km | Tilly (1906) 22.84km | Maria Jose (1918) 22.84km
+42,50.53583,-4.8894,Wreck showing any portion of hull or superstructure,n/a,n/a,,,,,
+43,50.62443,-5.01106,Non-dangerous wreck,n/a,dead,U-55,1918,2.66,medium,U-55 (1918) 2.66km | Runswick (1918) 3.45km | U-53 (1918) 6.44km
+44,50.6797,-4.90274,Non-dangerous wreck,n/a,dead,U-53,1918,9.25,medium,U-53 (1918) 9.25km | Dumfries (1915) 13.15km | Tilly (1906) 24.18km
+45,50.59777,-4.97606,Non-dangerous wreck,n/a,dead,Runswick,1918,4.09,medium,Runswick (1918) 4.09km | U-55 (1918) 4.18km | Hope (1843) 4.19km
+46,50.9019,-4.67443,Non-dangerous wreck,n/a,dead,Elna E,1941,5.8,medium,Elna E (1941) 5.8km | Tilly (1906) 25.33km | Maria Jose (1918) 25.33km
+47,50.83385,-4.97607,Non-dangerous wreck,n/a,dead,Tilly,1906,6.61,medium,Tilly (1906) 6.61km | Maria Jose (1918) 6.61km | Dumfries (1915) 8.78km
+48,50.81247,-4.91052,Non-dangerous wreck,n/a,dead,Dumfries,1915,10.22,medium,Dumfries (1915) 10.22km | Tilly (1906) 11.52km | Maria Jose (1918) 11.52km
+49,50.99217,-4.62444,Non-dangerous wreck,n/a,dead,Elna E,1941,5.33,medium,Elna E (1941) 5.33km
+50,50.59221,-4.9969,Non-dangerous wreck,n/a,dead,Runswick,1918,2.67,medium,Runswick (1918) 2.67km | Saint Georges (1918) 2.93km | U-55 (1918) 3.0km
+51,50.59027,-4.9794,Non-dangerous wreck,n/a,dead,Runswick,1918,3.93,medium,Runswick (1918) 3.93km | U-55 (1918) 4.21km | Hope (1843) 4.33km
+52,50.87718,-5.05773,Non-dangerous wreck,n/a,dead,Tilly,1906,1.71,medium,Tilly (1906) 1.71km | Maria Jose (1918) 1.71km | Dumfries (1915) 12.71km
+53,50.76775,-4.9044,Non-dangerous wreck,n/a,n/a,Dumfries,1915,9.12,medium,Dumfries (1915) 9.12km | Tilly (1906) 15.51km | Maria Jose (1918) 15.51km
+54,50.99697,-4.97267,Non-dangerous wreck,n/a,n/a,Tilly,1906,13.58,medium,Tilly (1906) 13.58km | Maria Jose (1918) 13.58km
+55,50.99625,-4.97122,Non-dangerous wreck,n/a,n/a,,,,,
+56,50.97551,-4.56223,Dangerous wreck,19180428,dead,Elna E,1941,5.66,medium,Elna E (1941) 5.66km
+57,50.63387,-5.01773,Non-dangerous wreck,n/a,dead,U-55,1918,3.37,medium,U-55 (1918) 3.37km | Runswick (1918) 4.25km | U-53 (1918) 5.31km
+58,50.61776,-4.85441,Non-dangerous wreck,n/a,dead,Anna Maria,1828,3.1,low,Anna Maria (1828) 3.1km | SS Lynx (1899) 3.18km | Castor 1 (1980) 3.18km
+59,50.59888,-4.99773,Dangerous wreck,n/a,dead,Runswick,1918,2.57,medium,Runswick (1918) 2.57km | U-55 (1918) 2.66km | Saint Georges (1918) 3.29km
+60,50.63721,-4.82886,Non-dangerous wreck,n/a,dead,Milly,1918,3.18,medium,Milly (1918) 3.18km | SS Lynx (1899) 4.92km | Castor 1 (1980) 4.92km
+61,50.99698,-4.86575,Non-dangerous wreck,n/a,n/a,Tilly,1906,17.5,medium,Tilly (1906) 17.5km | Maria Jose (1918) 17.5km
+62,50.95122,-4.61927,Dangerous wreck,n/a,n/a,Elna E,1941,0.91,high,Elna E (1941) 0.91km
+63,50.83586,-4.56123,Distributed remains of wreck,n/a,n/a,Caledonia,1843,0.47,medium,Caledonia (1843) 0.47km | Primrose (1852) 0.47km | Polbrae (1918) 0.47km

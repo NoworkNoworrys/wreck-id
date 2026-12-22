@@ -1,0 +1,14 @@
+lat,lon,water_depth_m,category,date_sunk,best_candidate,candidate_year,distance_km,confidence
+50.5157,-5.0345,7,Dangerous wreck,n/a,Aleppo Merchant,1658,1.72,medium
+50.9755,-4.5622,21,Dangerous wreck,19180428,Elna E,1941,5.66,medium
+50.8515,-4.6257,26,Dangerous wreck,19180502,Acacia,1916,1.71,medium
+50.6178,-4.8544,29,Non-dangerous wreck,n/a,Anna Maria,1828,3.1,low
+50.6372,-4.8289,30,Non-dangerous wreck,n/a,Milly,1918,3.18,medium
+50.9922,-4.6244,31,Non-dangerous wreck,n/a,Elna E,1941,5.33,medium
+50.9512,-4.6193,32,Dangerous wreck,n/a,Elna E,1941,0.91,high
+50.9019,-4.6744,33,Non-dangerous wreck,n/a,Elna E,1941,5.8,medium
+50.5922,-4.9969,33,Non-dangerous wreck,n/a,Runswick,1918,2.67,medium
+50.8608,-4.6768,34,Dangerous wreck,n/a,Acacia,1916,4.01,low
+51.0079,-4.5934,35,Dangerous wreck,n/a,Shad Thames,1918,4.44,low
+50.5903,-4.9794,35,Non-dangerous wreck,n/a,Runswick,1918,3.93,medium
+50.5989,-4.9977,35,Dangerous wreck,n/a,Runswick,1918,2.57,medium
